@@ -4,7 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Suporte Financeiro</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💰</text></svg>">
+   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <main class="container">
@@ -88,6 +90,10 @@
     <section class="card results-card hidden" id="results-section">
       <h2>Resultados</h2>
       <div class="summary" id="summary"></div>
+
+      <div class="actions result-actions">
+        <button type="button" id="export-pdf" class="secondary">Exportar PDF</button>
+      </div>
 
       <div class="chart-card">
         <h3>Maiores despesas</h3>

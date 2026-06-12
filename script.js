@@ -3,6 +3,7 @@ const resultsSection = document.getElementById("results-section");
 const summaryContainer = document.getElementById("summary");
 const chartElement = document.getElementById("chart");
 const hoursTableBody = document.querySelector("#hours-table tbody");
+const exportPdfButton = document.getElementById("export-pdf");
 
 const COLORS = [
   "#4f75ff",
@@ -179,4 +180,8 @@ form.addEventListener("reset", () => {
     clearResults();
     resultsSection.classList.add("hidden");
   }, 0);
+});
+
+exportPdfButton.addEventListener("click", () => {
+  window.print();
 });
